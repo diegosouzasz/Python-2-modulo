@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+body { margin:0; padding:24px 16px; font-family:system-ui, sans-serif; line-height:1.6; background:#f3f4f8; color:#222; }
+.container { max-width:720px; margin:0 auto; background:#fff; padding:28px; border-radius:12px; box-shadow:0 2px 12px rgba(0,0,0,.08); }
+h1 { margin:0 0 4px; color:#1f3a68; }
+h2 { color:#1f3a68; border-bottom:2px solid #dde3ee; padding-bottom:4px; font-size:1.15rem; }
+a { color:#1f5fbf; overflow-wrap:anywhere; }
+footer { margin-top:28px; font-size:.85rem; color:#666; }
+@media print { body { background:#fff; padding:0; } .container { box-shadow:none; } }
